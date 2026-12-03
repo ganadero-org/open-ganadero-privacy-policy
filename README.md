@@ -102,7 +102,7 @@ For significant changes, we will notify users directly through the application.
 
 The official version of this Privacy Policy is available at:
 
-[Ganadero.Org Privacy Policy](https://app.ganadero.org/legal/ganadero/privacy)
+[Ganadero.Org Privacy Policy](https://www.ganadero.org/legal/ganadero/privacy/)
 
 ## 10. Contact Information
 
