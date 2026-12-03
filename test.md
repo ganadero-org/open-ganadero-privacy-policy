@@ -1,7 +1,7 @@
 
 # Ganadero.Org — Privacy Policy
 
-**Last updated:** 23 November 2026
+**Last updated:** 03 Decembeer 2026
 
 ## 1. Introduction
 
