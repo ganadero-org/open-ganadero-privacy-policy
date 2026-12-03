@@ -19,7 +19,7 @@ The data controller is **DESERET LTD**, a private limited company registered in 
 | Email, name and password (stored as a hash, never in plain text). | Create your account and sign in. |
 | Farm records: animals, ear tags, calvings, weighings, treatments, matings, field locations, tasks, finance and contact details you enter (owner, veterinarian, accountant, insurance). | Store your records on your phone and synchronise them with your account to prevent data loss and enable access across devices. |
 | Approximate location at sign-in (only with your consent). | Notify you if someone accesses your account from an unfamiliar location. Retained for a maximum of 90 days. |
-| Technical data: random installation identifier (not tied to you or your phone), iPhone model, iOS version and application version. | Maintain account security and resolve technical issues. |
+| Technical data: random installation identifier (not tied to you or your phone), iPhone/Android model, iOS/Android version and application version. | Maintain account security and resolve technical issues. |
 | Comments and ratings you submit. | Improve the application. |
 
 ### Our Privacy Commitments
@@ -33,13 +33,13 @@ The data controller is **DESERET LTD**, a private limited company registered in 
 
 Your data is stored:
 
-- On your iPhone, using iOS data protection.
+- On your iPhone/Android, using iOS/Android data protection.
 - In the device keychain, for session information.
 - On our server, hosted on Oracle Cloud in the Madrid region, European Union (EU).
 
 All communications are encrypted using HTTPS.
 
-Face ID, if enabled, is handled exclusively by your iPhone. The application never receives your facial or fingerprint data.
+Face ID, if enabled, is handled exclusively by your iPhone/Android. The application never receives your facial or fingerprint data.
 
 ## 4. Data Retention
 
@@ -83,7 +83,7 @@ The legal basis for processing your personal data is the provision of the servic
 
 For approximate location data collected at sign-in, the legal basis is your consent.
 
-You may withdraw your consent at any time through your iOS device settings.
+You may withdraw your consent at any time through your iOS/Android device settings.
 
 ## 7. Children's Privacy
 
