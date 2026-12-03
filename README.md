@@ -1,7 +1,7 @@
 # Ganadero.Org — Privacy Policy
 Product Status: Research and Development — Experimental Version (Beta)
 
-**Last updated:** 03 Decembeer 2026
+**Last updated:** 03 December 2026
 
 ## 1. Introduction
 
