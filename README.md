@@ -2,7 +2,7 @@
 Product Status: Research and Development — Experimental Version (Beta)
 
 **Last updated:** 03 December 2026
-**Version 2.2**
+**Version 2.1**
 
 ## 1. Introduction
 
